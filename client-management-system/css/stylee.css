@@ -1,0 +1,81 @@
+body {
+  font-family: 'PT Sans', sans-serif;
+  background-color: #252585;
+  margin: 0;
+  padding: 0;
+}
+#spy {
+  
+   background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('../image/banner3.jpg') no-repeat center center;
+  background-size: cover;
+  color: white;
+  min-height: 100vh;
+  text-align: center;
+  padding-top: 30px;
+}
+
+#spy h1 a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+#spy .nav-pills .nav-link {
+  color: #ddd;
+  font-size: 17px;
+  padding: 6px;
+  transition: 0.3s;
+}
+
+#spy .nav-pills .nav-link:hover,
+#spy .nav-pills .nav-link.active {
+  background-color: #1577e0;
+  color: #fff;
+}
+
+.btn-theme {
+  background-color: #007bff;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-theme:hover {
+  background-color: #0056b3;
+}
+
+.w3ls-banner {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('../image/banner4.jpg') no-repeat center center;
+  background-size: cover;
+  height: 100vh;
+  color: white;
+  text-shadow: 1px 1px 5px #000;
+}
+
+.bnr-w3pvt h4 {
+  font-size: 20px;
+}
+
+.bnr-w3pvt h2 {
+  font-size: 70px;
+  margin: 30px 0;
+}
+
+.bnr-w3pvt p {
+  font-size: 12px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.footer-bottom {
+  background-color: #004181;
+  padding: 10px;
+}
+.footer-copy p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #eff2f2;
+}

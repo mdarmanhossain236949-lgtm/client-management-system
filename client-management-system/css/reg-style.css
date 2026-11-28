@@ -1,0 +1,160 @@
+/* Reset & base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+}
+
+/* Form container */
+.container {
+    background: #ffffff;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    max-width: 600px;
+    width: 100%;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+/* Heading */
+.container h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Form group & labels */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+/* Inputs & textarea */
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    color: #333;
+    background-color: #fff;
+}
+
+.form-control:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 8px rgba(37,117,252,0.3);
+    outline: none;
+}
+
+textarea.form-control {
+    resize: vertical;
+}
+
+/* Show/Hide password button */
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper .show-btn {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Password rules list */
+#password-rules {
+    margin-top: 8px;
+    padding-left: 20px;
+    font-size: 13px;
+}
+
+#password-rules li {
+    padding: 5px 0;
+    font-weight: normal;
+    color: red; /* default invalid */
+}
+
+#password-rules li.valid {
+    color: green;
+    font-weight: bold;
+}
+
+#password-rules li.invalid {
+    color: red;
+    font-weight: normal;
+}
+
+/* Buttons */
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    background: #2575fc;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #6a11cb;
+}
+
+/* Link */
+p a {
+    color: #2575fc;
+    text-decoration: none;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .container {
+        padding: 30px 25px;
+        max-width: 400px;
+    }
+
+    body {
+        padding: 30px 10px;
+    }
+
+    input[type="password"], input[type="text"], textarea {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .btn-primary {
+        font-size: 15px;
+        padding: 10px;
+    }
+}
